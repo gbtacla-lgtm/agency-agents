@@ -25,7 +25,7 @@ The fork contains 283 role profiles in 18 divisions. This conversion packages th
 - Five independent skill ZIPs, each with `SKILL.md`, a relevant profile index, source notice, and the original MIT license.
 - The router's full profile index lists all 283 roles, their division, source-authored one-line description, and direct source-file link.
 - The four specialist skills include a selected source-profile map and instructions tailored to the existing agent's remit.
-- The packages contain no executable scripts and do not include the full original agent prompt files.
+- Each ZIP contains exactly one top-level skill folder and one SKILL.md, plus its references and license files. The packages contain no executable scripts and do not include the full original agent prompt files.
 
 ## Source and safety notes
 
